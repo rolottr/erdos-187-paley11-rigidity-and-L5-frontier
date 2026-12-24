@@ -1,0 +1,31 @@
+=== 1. Verify Paley-11 44-Block Set & 10-Bit Overlap Uniqueness ===
+  OK: 44 distinct Paley-11 blocks; all 48 valid 10-bit overlaps preserve (shift, sign) uniquely.
+
+=== 2. Verify All 7 Exact L(d)<=5 Frontier Periodic Witnesses & (N*-1) Finite Witnesses ===
+  OK: (3,3,3) periodic P=4 satisfies all 3 difference bounds | OK: (3,3,4) finite N=20 avoids all forbidden APs
+  OK: (2,3,6) periodic P=18 satisfies all 6 difference bounds | OK: (2,3,7) finite N=41 avoids all forbidden APs
+  OK: (2,2,17) periodic P=40 satisfies all 17 difference bounds | OK: (2,2,18) finite N=142 avoids all forbidden APs
+  OK: (1,4,4) periodic P=5 satisfies all 4 difference bounds | OK: (1,4,5) finite N=33 avoids all forbidden APs
+  OK: (1,3,10) periodic P=56 satisfies all 10 difference bounds | OK: (1,3,11) finite N=82 avoids all forbidden APs
+  OK: (0,5,10) periodic P=11 satisfies all 10 difference bounds | OK: (0,5,11) finite N=89 avoids all forbidden APs
+  OK: (0,4,17) periodic P=54 satisfies all 17 difference bounds | OK: (0,4,18) finite N=124 avoids all forbidden APs
+
+=== 3. Verify Sharpness Periodic Witnesses (b=6 Paley-7, b=5, and (1,4) min L(5)=6) ===
+  OK: b=6 Paley-7 periodic P=7 satisfies all 8 difference bounds (L(7)=inf, L(11)=3 < inf)
+  OK: a=1,b=4 min L(5)=6 periodic P=12 satisfies all 5 difference bounds (exact L(5)=6)
+  OK: b=5 P=6 periodic P=6 satisfies all 6 difference bounds (L(6)=inf, L(11)=3)
+
+=== 4. Verify All 11 Saved RUP/DRAT Refutation Certificates (Zero External Solver) ===
+  OK: RUP verified rigidity_b7_paley11_N31.drat (452 addition steps)
+  OK: RUP verified rigidity_a3_mod4_N20.drat (16 addition steps)
+  OK: RUP verified upgrade_b7_d8_N35.drat (113 addition steps)
+  OK: RUP verified upgrade_b7_d9_N38.drat (109 addition steps)
+  OK: RUP verified upgrade_b7_d10_N31.drat (109 addition steps)
+  OK: RUP verified upgrade_b6_d10_N39.drat (165 addition steps)
+  OK: RUP verified unsat_3_3_4_N21.drat (20 addition steps)
+  OK: RUP verified unsat_2_3_7_N42.drat (128 addition steps)
+  OK: RUP verified unsat_1_4_5_N34.drat (228 addition steps)
+  OK: RUP verified unsat_1_3_11_N83.drat (1146 addition steps)
+  OK: RUP verified unsat_0_5_11_N90.drat (3397 addition steps)
+
+ALL STDLIB CHECKS & 11 RUP PROOFS PASSED in 1.568s

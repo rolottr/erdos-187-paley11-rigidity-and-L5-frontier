@@ -1,0 +1,199 @@
+{
+  "frontier_L5": [
+    {
+      "a": 3,
+      "b": 3,
+      "max_e": 3,
+      "witness_period": 4,
+      "witness": "1100",
+      "refuted_triple": [
+        3,
+        3,
+        4
+      ],
+      "exact_min_unsat_N": 21,
+      "max_sat_window_N": 20,
+      "max_sat_witness": "10011001100110011001",
+      "cadical_sec": 0.0,
+      "glucose4_sec": 0.0001
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "max_e": 6,
+      "witness_period": 18,
+      "witness": "110110011001001100",
+      "refuted_triple": [
+        2,
+        3,
+        7
+      ],
+      "exact_min_unsat_N": 42,
+      "max_sat_window_N": 41,
+      "max_sat_witness": "10011001100100110011011001100110110011001",
+      "cadical_sec": 0.0004,
+      "glucose4_sec": 0.0004
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "max_e": 17,
+      "witness_period": 40,
+      "witness": "1001100110100101101001100110010110100101",
+      "refuted_triple": [
+        2,
+        2,
+        18
+      ],
+      "exact_min_unsat_N": 143,
+      "max_sat_window_N": 142,
+      "max_sat_witness": "1001001100100110011001011001100101101100110011010010110100110011001011010010110011001101001011010011001100101101100110010110011001101100110010",
+      "cadical_sec": 0.3329,
+      "glucose4_sec": 0.294
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "max_e": 4,
+      "witness_period": 5,
+      "witness": "11010",
+      "refuted_triple": [
+        1,
+        4,
+        5
+      ],
+      "exact_min_unsat_N": 34,
+      "max_sat_window_N": 33,
+      "max_sat_witness": "100110010101101011010010101100100",
+      "cadical_sec": 0.0008,
+      "glucose4_sec": 0.0007
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "max_e": 10,
+      "witness_period": 56,
+      "witness": "10011001100110101001011010100110011001100101011010010101",
+      "refuted_triple": [
+        1,
+        3,
+        11
+      ],
+      "exact_min_unsat_N": 83,
+      "max_sat_window_N": 82,
+      "max_sat_witness": "1100110101001011010100110011001100101011010010101100110011001101010010110101001100",
+      "cadical_sec": 0.0068,
+      "glucose4_sec": 0.0076
+    },
+    {
+      "a": 0,
+      "b": 5,
+      "max_e": 10,
+      "witness_period": 11,
+      "witness": "11101101000",
+      "refuted_triple": [
+        0,
+        5,
+        11
+      ],
+      "exact_min_unsat_N": 90,
+      "max_sat_window_N": 89,
+      "max_sat_witness": "11000110100111010011101001110001001011100010110111000101101110001101000110100011010011100",
+      "cadical_sec": 0.0277,
+      "glucose4_sec": 0.0181
+    },
+    {
+      "a": 0,
+      "b": 4,
+      "max_e": 17,
+      "witness_period": 54,
+      "witness": "100011010110100011100011101001010011100010011100011011",
+      "refuted_triple": [
+        0,
+        4,
+        18
+      ],
+      "exact_min_unsat_N": 125,
+      "max_sat_window_N": 124,
+      "max_sat_witness": "1000111001110110100011100011010001101110001100011010110100011100011101001010011100111000100111010011100011101001010110001110",
+      "cadical_sec": 4.2375,
+      "glucose4_sec": 4.8738
+    }
+  ],
+  "upgrades": [
+    {
+      "b": 7,
+      "forced_d": 8,
+      "forced_L_bound": 3,
+      "min_margin_R": 5,
+      "window_N": 35,
+      "cadical_sec": 0.0003,
+      "glucose4_sec": 0.0002
+    },
+    {
+      "b": 7,
+      "forced_d": 9,
+      "forced_L_bound": 3,
+      "min_margin_R": 5,
+      "window_N": 38,
+      "cadical_sec": 0.0003,
+      "glucose4_sec": 0.0003
+    },
+    {
+      "b": 7,
+      "forced_d": 10,
+      "forced_L_bound": 3,
+      "min_margin_R": 0,
+      "window_N": 31,
+      "cadical_sec": 0.0003,
+      "glucose4_sec": 0.0002
+    },
+    {
+      "b": 6,
+      "forced_d": 10,
+      "forced_L_bound": 3,
+      "min_margin_R": 4,
+      "window_N": 39,
+      "cadical_sec": 0.0005,
+      "glucose4_sec": 0.0004
+    }
+  ],
+  "rigidity": {
+    "b7_paley11_global_rigidity": {
+      "hypothesis": "L(d) <= 3 for all 1 <= d <= 7",
+      "window_N": 31,
+      "interior_block_positions": "11..21",
+      "allowed_11bit_blocks": 44,
+      "overlap_uniqueness_transitions": 48,
+      "proof_certificate": "proofs/rigidity_b7_paley11_N31.drat",
+      "consequences": [
+        "10 of 11 residue classes mod 11 are uniquely forced to the Paley-11 Legendre pattern (up to shift and colour swap)",
+        "L(8), L(9), L(10) <= 3 automatically",
+        "L(11) = infinity"
+      ]
+    },
+    "a3_mod4_global_rigidity": {
+      "hypothesis": "L(d) <= 2 for all 1 <= d <= 3",
+      "window_N": 20,
+      "proof_certificate": "proofs/rigidity_a3_mod4_N20.drat",
+      "consequence": "Uniquely forces period-4 colouring 0011 (up to shift and colour swap), hence L(4) = infinity"
+    }
+  },
+  "sharpness_witnesses": {
+    "b6_no_mod11_rigidity": {
+      "period": 7,
+      "witness": "1110100",
+      "note": "Paley-7 colouring: satisfies L(1..6)<=3, L(10)=3, L(11)=3 (finite!), L(7)=inf"
+    },
+    "b5_finite_L11": {
+      "period": 6,
+      "witness": "100011",
+      "note": "Period-6 colouring: satisfies L(1..5)<=3, L(11)=3 (finite!), L(6)=inf"
+    },
+    "a1_b4_min_L5": {
+      "period": 12,
+      "witness": "101010010101",
+      "note": "Satisfies L(1)<=2, L(2..4)<=3, exact L(5)=6 (sharp minimum since (1,4,5) is UNSAT at N*=34)"
+    }
+  }
+}

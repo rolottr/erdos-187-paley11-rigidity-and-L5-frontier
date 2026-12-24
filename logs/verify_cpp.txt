@@ -1,0 +1,15 @@
+PASS Paley-11: 44 blocks, all 48 10-bit overlaps preserve (shift, sign) uniquely.
+PASS Sharpness witnesses: b=6 Paley-7 (P=7), a=1,b=4 min L(5)=6 (P=12), b=5 (P=6).
+PASS RUP rigidity_b7_paley11_N31.drat (452 steps)
+PASS RUP rigidity_a3_mod4_N20.drat (16 steps)
+PASS RUP proofs/upgrade_b7_d8_N35.drat (113 steps)
+PASS RUP proofs/upgrade_b7_d9_N38.drat (109 steps)
+PASS RUP proofs/upgrade_b7_d10_N31.drat (109 steps)
+PASS RUP proofs/upgrade_b6_d10_N39.drat (165 steps)
+PASS RUP proofs/unsat_3_3_4_N21.drat (20 steps)
+PASS RUP proofs/unsat_2_3_7_N42.drat (128 steps)
+PASS RUP proofs/unsat_1_4_5_N34.drat (228 steps)
+PASS RUP proofs/unsat_1_3_11_N83.drat (1146 steps)
+PASS RUP proofs/unsat_0_5_11_N90.drat (3397 steps)
+
+ALL C++17 INDEPENDENT CHECKS & 11 RUP PROOFS PASSED in 87.67 ms

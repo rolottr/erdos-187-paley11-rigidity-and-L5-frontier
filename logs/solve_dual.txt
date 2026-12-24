@@ -1,0 +1,16 @@
+=== Dual-Solver Verification (CaDiCaL 1.9.5 + Glucose4) ===
+  DUAL UNSAT frontier (3,3,4) N*=21: CaDiCaL195=0.0001s, Glucose4=0.0000s
+  DUAL UNSAT frontier (2,3,7) N*=42: CaDiCaL195=0.0005s, Glucose4=0.0004s
+  DUAL UNSAT frontier (2,2,18) N*=143: CaDiCaL195=0.3241s, Glucose4=0.2960s
+  DUAL UNSAT frontier (1,4,5) N*=34: CaDiCaL195=0.0009s, Glucose4=0.0006s
+  DUAL UNSAT frontier (1,3,11) N*=83: CaDiCaL195=0.0066s, Glucose4=0.0074s
+  DUAL UNSAT frontier (0,5,11) N*=90: CaDiCaL195=0.0275s, Glucose4=0.0178s
+  DUAL UNSAT frontier (0,4,18) N*=125: CaDiCaL195=4.5427s, Glucose4=5.1334s
+  DUAL UNSAT upgrade b=7=>L(8)<=3 N=35: CaDiCaL195=0.0004s, Glucose4=0.0002s
+  DUAL UNSAT upgrade b=7=>L(9)<=3 N=38: CaDiCaL195=0.0003s, Glucose4=0.0003s
+  DUAL UNSAT upgrade b=7=>L(10)<=3 N=31: CaDiCaL195=0.0003s, Glucose4=0.0002s
+  DUAL UNSAT upgrade b=6=>L(10)<=3 N=39: CaDiCaL195=0.0006s, Glucose4=0.0004s
+  DUAL UNSAT rigidity b=7 Paley-11 exhaustion N=31: CaDiCaL195=0.0018s, Glucose4=0.0013s
+  DUAL UNSAT rigidity a=3 mod-4 N=20: CaDiCaL195=0.0000s, Glucose4=0.0000s
+
+ALL 13 DUAL-SOLVER UNSAT CHECKS PASSED in 10.38s
